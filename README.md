@@ -25,7 +25,7 @@ So you can keep one line that starts every prompt and one line that ends every p
 - The **last line** of the prompt box is the end. **Every line above it** is the start, so the start can be several lines.
 - Empty lines are ignored when finding the last line.
 - If the prompt box has only one line, there is nothing to go between, so each list line is added at the end (as with *end*). The console says so.
-- **Negative prompt:** a list line with `--negative_prompt "..."` puts its text between the lines of the negative prompt box in the same way.
+- **Negative prompt:** a list line written as options, such as `--prompt "an old lighthouse" --negative_prompt "people"`, puts its negative text between the lines of the negative prompt box in the same way. (The script reads options only when the whole line is options.)
 - The other per-line options of the script (`--steps`, `--seed` and so on) work as usual.
 
 ## Install

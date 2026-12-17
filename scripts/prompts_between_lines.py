@@ -131,6 +131,9 @@ def wrap_run(cls):
 
 
 def patch_script_class():
+    # Every copy is wrapped: some installs load more than one (for example a
+    # backup copy left in the scripts folder).
+    found = 0
     for data in scripts.scripts_data:
         cls = data.script_class
         try:
@@ -139,9 +142,10 @@ def patch_script_class():
             title = None
         if title == TARGET_TITLE or cls.__name__ == "PromptsFromTexts":
             wrap_run(cls)
-            return True
-    print(f"{LOG} couldn't find the {TARGET_TITLE} script; nothing added")
-    return False
+            found += 1
+    if not found:
+        print(f"{LOG} couldn't find the {TARGET_TITLE} script; nothing added")
+    return found > 0
 
 
 def add_radio_choice(component, **kwargs):
