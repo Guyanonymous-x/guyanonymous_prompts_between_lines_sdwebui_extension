@@ -30,8 +30,15 @@ So you can keep one line that starts every prompt and one line that ends every p
 
 ## Install
 
-- **From the WebUI:** open **Extensions ▸ Install from URL**, enter this repository's URL and click **Install**, then **Extensions ▸ Installed ▸ Apply and restart UI**.
-- **Without git:** download the zip from the latest release, unzip it into your WebUI's `extensions` folder, then restart the WebUI.
+- **From the WebUI:** open **Extensions ▸ Install from URL**, enter
+  `https://github.com/Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension`
+  and click **Install**, then **Extensions ▸ Installed ▸ Apply and restart UI**.
+- **With git:** in your WebUI's `extensions` folder, run
+  ```
+  git clone https://github.com/Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension.git
+  ```
+  then restart the WebUI.
+- **Without git:** download `Guyanonymous_PromptsBetweenLines_v1.0.zip` from https://github.com/Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension/releases/latest, unzip it into your WebUI's `extensions` folder, then restart the WebUI.
 
 Then pick **Prompts from file or textbox** under *Script* in txt2img or img2img: *Insert prompts at the* now shows **between lines**.
 
